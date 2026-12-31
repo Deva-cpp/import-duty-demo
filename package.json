@@ -1,0 +1,14 @@
+{
+  "name": "import-duty-demo",
+  "version": "1.0.0",
+  "description": "A tiny program that shows Import Duty at work on a pull request.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.23",
+    "picocolors": "^1.1.1"
+  }
+}

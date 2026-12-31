@@ -1,0 +1,10 @@
+name: Packages
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  import-duty:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: Deva-cpp/import-duty@v1
