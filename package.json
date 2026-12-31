@@ -9,6 +9,7 @@
   },
   "dependencies": {
     "dayjs": "^1.11.23",
+    "lodahs": "^0.0.1-security",
     "picocolors": "^1.1.1"
   }
 }
